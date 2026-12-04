@@ -72,3 +72,6 @@ main{max-width:1150px;margin:0 auto;padding:0 1.2em 4em}
 @keyframes niebla{from{transform:translateX(-4%)}to{transform:translateX(4%)}}
 @media (max-width:700px){nav a{margin-left:.7em}.guia{grid-template-columns:1fr}.puerta .texto{padding:1.2em}body{font-size:17px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.programada .si-abierta{display:none} .programada.abierta .si-abierta{display:block} .programada.abierta .si-cerrada{display:none}
+.ficha-prog>div>.ficha{height:100%}
+.velo.vertical{aspect-ratio:9/16}
