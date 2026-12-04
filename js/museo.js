@@ -7,3 +7,9 @@ document.querySelectorAll('.pantalla[data-yt]').forEach(p => p.addEventListener(
 }, { once: true }));
 // niebla baja
 const n = document.createElement('div'); n.className = 'niebla'; n.setAttribute('aria-hidden', 'true'); document.body.appendChild(n);
+// salas programadas: se abren solas a la hora del estreno
+function abrirSalas() {
+  const ahora = Date.now();
+  document.querySelectorAll('.programada[data-abre]').forEach(e => { if (ahora >= Date.parse(e.dataset.abre)) e.classList.add('abierta'); });
+}
+abrirSalas(); setInterval(abrirSalas, 60000);
