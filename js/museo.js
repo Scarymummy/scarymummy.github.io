@@ -13,3 +13,14 @@ function abrirSalas() {
   document.querySelectorAll('.programada[data-abre]').forEach(e => { if (ahora >= Date.parse(e.dataset.abre)) e.classList.add('abierta'); });
 }
 abrirSalas(); setInterval(abrirSalas, 60000);
+// contador: suma una vez por navegador y dia; las demas paginas solo leen el numero
+const marco = document.querySelector('.contador');
+if (marco && location.hostname === 'scarymummy.github.io') {
+  const hoy = new Date().toISOString().slice(0, 10);
+  let nueva = true;
+  try { nueva = localStorage.getItem('visita') !== hoy; } catch (e) {}
+  fetch('https://abacus.jasoncameron.dev/' + (nueva ? 'hit' : 'get') + '/scarymummy-github-io/visitas')
+    .then(r => r.ok ? r.json() : Promise.reject())
+    .then(d => { marco.querySelector('b').textContent = d.value; marco.hidden = false; try { localStorage.setItem('visita', hoy); } catch (e) {} })
+    .catch(() => {});
+}
