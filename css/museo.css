@@ -44,7 +44,8 @@ main{max-width:1150px;margin:0 auto;padding:0 1.2em 4em}
 .fecha{display:inline-block;margin:.7em .9em 0;font-size:.8rem;color:var(--laton);border:1px solid #5b4a2e;padding:.05em .6em;letter-spacing:.08em;text-transform:uppercase}
 .cerrada{opacity:.75}
 .velo{aspect-ratio:16/9;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--laton);
-  letter-spacing:.2em;text-transform:uppercase;background:repeating-linear-gradient(45deg,#120f0c 0 14px,#17130f 14px 28px)}
+  letter-spacing:.2em;text-transform:uppercase;justify-content:flex-end;padding-bottom:1.2em;text-shadow:0 2px 8px #000,0 0 18px #000;
+  background:linear-gradient(0deg,#000d 0,#0000 55%),url(../img/sala_cerrada.jpg) center/cover no-repeat,#120f0c}
 .velo small{letter-spacing:.05em;text-transform:none;color:var(--gris)}
 .guia{display:grid;grid-template-columns:minmax(180px,320px) 1fr;gap:2em;align-items:center}
 .guia img{width:100%;border:1px solid #3a2f22;filter:contrast(1.05);box-shadow:0 0 40px #000}
